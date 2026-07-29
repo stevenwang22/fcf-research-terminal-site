@@ -1,0 +1,2 @@
+company_code,event_date,event_type,metric_to_watch,validation_rule,status,source_url
+601728.SH,2026-08-01,earnings,operating_cash_flow,OCF同比下降超过20%则重新检查,待验证,

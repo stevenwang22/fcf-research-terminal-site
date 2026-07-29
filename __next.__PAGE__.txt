@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[70468,["/fcf-research-terminal-site/_next/static/chunks/0lgzyxbqj5eqh.js","/fcf-research-terminal-site/_next/static/chunks/000.09dz07d7f.js","/fcf-research-terminal-site/_next/static/chunks/06ux23edfugqv.js"],"default"]
+3:I[84080,["/fcf-research-terminal-site/_next/static/chunks/0lgzyxbqj5eqh.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/fcf-research-terminal-site/_next/static/chunks/000.09dz07d7f.js","async":true}],["$","script","script-1",{"src":"/fcf-research-terminal-site/_next/static/chunks/06ux23edfugqv.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"HIDsp7QVBJlGOQOKTJh_H"}
+5:null

@@ -1,0 +1,1 @@
+{"ok":true,"refreshedAt":"2026-07-29T01:08:22.598Z","dataFreezeTime":"2026-07-28T14:30:10+08:00","sourceMode":"bundled-snapshot","message":"已检查：当前未配置生产行情密钥，继续使用14:30可追溯快照","nextActions":["配置WIND_API_KEY或TUSHARE_TOKEN后启用服务端行情适配器","财务数据可通过本地CSV/XLSX/JSON导入"]}

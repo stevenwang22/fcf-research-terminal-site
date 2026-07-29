@@ -1,0 +1,2 @@
+company_code,rule_type,operator,threshold,severity,enabled,validation_note
+601728.SH,fcf_yoy_change,lt,-30,red,true,FCF同比下降超过30%时重新检查
